@@ -1,4 +1,5 @@
-{
+
+ {
     "ClusterName": "miningcore.com",									   
     "logging": {
         // Logging level "info" or "debug"
@@ -86,14 +87,14 @@
     },
     // Pool & Miner performance Statistics
     "statistics": {
-	// Interval to calculate the statistics (seconds)
-	"statsUpdateInterval": 60,
-	// Stats calculation window (minutes)
-	"hashrateCalculationWindow": 5,
-	// Stats DB cleanup interval (hours)
-	"statsCleanupInterval": 48,
-	// Stats history to cleanup is DB. older then x (days)
-	"statsDBCleanupHistory": 365
+        // Interval to calculate the statistics (seconds)
+        "statsUpdateInterval": 60, 
+        // Stats calculation window (minutes)
+        "hashrateCalculationWindow": 5,
+        // Stats DB cleanup interval (hours)
+        "statsCleanupInterval": 48, 
+        // Stats history to cleanup is DB. older then x (days)
+        "statsDBCleanupHistory": 365 
     },
     "pools": [
         {
@@ -215,4 +216,4 @@
             }
         }
     ]
-}
+ }
